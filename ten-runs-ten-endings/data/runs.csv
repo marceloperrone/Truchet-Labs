@@ -1,0 +1,22 @@
+run,test,respondents,rounds,checkpoints
+same-cast-40-01,same_cast_40,40,6,0 2 4 6
+same-cast-40-02,same_cast_40,40,6,0 2 4 6
+same-cast-40-03,same_cast_40,40,6,0 2 4 6
+same-cast-40-04,same_cast_40,40,6,0 2 4 6
+same-cast-40-05,same_cast_40,40,6,0 2 4 6
+same-cast-40-06,same_cast_40,40,6,0 2 4 6
+same-cast-40-07,same_cast_40,40,6,0 2 4 6
+same-cast-40-08,same_cast_40,40,6,0 2 4 6
+same-cast-40-09,same_cast_40,40,6,0 2 4 6
+same-cast-40-10,same_cast_40,40,6,0 2 4 6
+bigger-panel-70-01,bigger_panel_70,70,10,0 2 4 6 8 10
+bigger-panel-70-02,bigger_panel_70,70,10,0 2 4 6 8 10
+bigger-panel-70-03,bigger_panel_70,70,10,0 2 4 6 8 10
+bigger-panel-70-04,bigger_panel_70,70,10,0 2 4 6 8 10
+bigger-panel-70-05,bigger_panel_70,70,10,0 2 4 6 8 10
+new-cast-40-01,new_cast_40,40,6,0 2 4 6
+new-cast-40-02,new_cast_40,40,6,0 2 4 6
+new-cast-40-03,new_cast_40,40,6,0 2 4 6
+new-cast-40-04,new_cast_40,40,6,0 2 4 6
+new-cast-40-05,new_cast_40,40,6,0 2 4 6
+new-cast-40-06,new_cast_40,40,6,0 2 4 6
