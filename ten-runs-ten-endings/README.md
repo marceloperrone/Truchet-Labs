@@ -39,3 +39,7 @@ It needs Python 3 and nothing else. It prints the range of the ten identical run
 ## Citation
 
 > Truchet, "Ten identical runs, ten different endings", Truchet Research, October 2026. https://truchet.ai/research/ten-runs-ten-endings
+
+## License
+
+This dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, as long as you credit Truchet, link to the license and say if you made changes. The citation above is enough for the credit. The full text is in `LICENSE`.
